@@ -2,7 +2,7 @@
 
 Single-page site for a small-batch coffee shop and bakery: the menu, opening hours, two branch cards with map links, an order preview with a cart, a table booking form.
 
-Live demo: https://ahmedsakr-ai.github.io/sample-websites/cafe/
+Live demo: https://ahmedsaakr2007-arch.github.io/landing-samples/cafe/
 
 ## Screens
 
